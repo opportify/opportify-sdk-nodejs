@@ -50,14 +50,13 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^22.9.3",
+    "@types/node": "^20.19.43",
     "@types/request": "^2.48.12",
     "jest": "^30.5.2",
     "ts-jest": "^29.2.0",
     "typescript": "^5.7.2"
   },
   "sideEffects": false,
-  "dependencies": {},
   "jest": {
     "preset": "ts-jest",
     "testEnvironment": "node",

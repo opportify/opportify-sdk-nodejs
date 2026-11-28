@@ -8,6 +8,11 @@ updates:
     # release has time to be detected and unpublished.
     cooldown:
       default-days: 5
+    ignore:
+      # Types must match the oldest supported Node (engines.node >=20), so
+      # newer Node majors are never proposed. Bump this with engines.node.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types: ["minor", "patch"]
