@@ -8,7 +8,7 @@
     "type": "git",
     "url": "git+https://github.com/opportify/opportify-sdk-nodejs.git"
   },
-  "homepage": "https://github.com/opportify/opportify-sdk-nodejs",
+  "homepage": "https://www.opportify.ai",
   "keywords": [
     "opportify",
     "nodejs",
