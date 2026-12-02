@@ -65,7 +65,7 @@ export interface ExportStatusResponse {
      */
     updatedAt: string;
     /**
-     * Pre-signed URL to download the export file. Only present when status is `COMPLETED`. Format: uri. Example: "https://opportify-batch-analysis.s3.amazonaws.com/...".
+     * Pre-signed URL to download the export file. Only present when status is `COMPLETED`. Format: uri. Example: "https://downloads.example.com/exports/...".
      * @type {string}
      * @memberof ExportStatusResponse
      */
