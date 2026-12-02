@@ -1,7 +1,7 @@
 {
   "name": "@opportify/sdk-nodejs",
   "author": "Opportify, Inc.",
-  "description": "Opportify SDK for NodeJs",
+  "description": "Official Opportify SDK for Node.js: Fraud Protection, Email Insights and IP Insights APIs for fraud prevention and security.",
   "version": "1.0.0",
   "license": "Apache-2.0",
   "repository": {
@@ -16,7 +16,17 @@
     "email",
     "ip",
     "insights",
-    "ai"
+    "ai",
+    "security",
+    "cybersecurity",
+    "fraud-prevention",
+    "fraud-detection",
+    "bot-detection",
+    "risk-scoring",
+    "email-validation",
+    "email-verification",
+    "ip-intelligence",
+    "typescript"
   ],
   "engines": {
     "node": ">=20"
