@@ -1,14 +1,14 @@
 {
   "name": "@opportify/sdk-nodejs",
   "author": "Opportify, Inc.",
-  "description": "Opportify SDK for NodeJs",
+  "description": "Official Opportify SDK for Node.js: Fraud Protection, Email Insights and IP Insights APIs for fraud prevention and security.",
   "version": "1.0.0",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/opportify/opportify-sdk-nodejs.git"
   },
-  "homepage": "https://www.opportify.ai",
+  "homepage": "https://www.opportify.ai/?utm_source=opportify-sdk-nodejs&utm_medium=readme&utm_campaign=developer-ecosystem",
   "keywords": [
     "opportify",
     "nodejs",
@@ -16,7 +16,17 @@
     "email",
     "ip",
     "insights",
-    "ai"
+    "ai",
+    "security",
+    "cybersecurity",
+    "fraud-prevention",
+    "fraud-detection",
+    "bot-detection",
+    "risk-scoring",
+    "email-validation",
+    "email-verification",
+    "ip-intelligence",
+    "typescript"
   ],
   "engines": {
     "node": ">=20"
@@ -55,6 +65,10 @@
     "jest": "^30.5.2",
     "ts-jest": "^29.2.0",
     "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   },
   "sideEffects": false,
   "jest": {
