@@ -64,7 +64,7 @@
     "@types/request": "^2.48.12",
     "jest": "^30.5.2",
     "ts-jest": "^29.2.0",
-    "typescript": "^5.7.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "glob": "^14.0.6",
